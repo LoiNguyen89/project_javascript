@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./../css/edit.css" />
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+  </head>
+  <body>
+    <div class="container">
+      <div class="trello">
+        <img
+          src="../assets/img/./5543fa15ec2bf2848bcc7e055bf7365b9ab61012.png"
+          alt=""
+        />
+      </div>
+      <div class="null"></div>
+    </div>
+    <div class="container01">
+      <div class="table">
+        <div>YOUR DASHBOART</div>
+        <div>
+          <a id="button01" href=""><i class="fa-solid fa-bars"></i> User dashboart</a>
+        </div>
+        <div>
+          <a id="addnew" href=""><i class="fa-solid fa-star"></i> Add newuser</a>
+        </div>
+        <div>
+          <a id="button02" href=""><i class="fa-solid fa-right-from-bracket"></i> Sign out</a>
+        </div>
+      </div>
+      <div class="container02">
+        <h2>
+          <i class="fa-solid fa-bars"></i>
+          User Management
+        </h2>
+        <div>
+          <div class="addNew">Edit user</div>
+          <div class="container03">
+            <div>
+              <p>User code</p>
+              <input id="userCode" class="class" type="text"  disabled/>
+            </div>
+            <div>
+              <p>User name</p>
+              <input id="userName" class="class" type="text" />
+            </div>
+          </div>
+          <div class="container03">
+            <div>
+              <p>Email</p>
+              <input id="email" class="class" type="text" disabled/>
+            </div>
+            <div>
+              <p>Password</p>
+              <input id="password" class="class" type="password" />
+            </div>
+          </div>
+          <div class="container03">
+            <div>
+              <p>Role</p>
+              <select id="role" class="class01">
+                <option value="Admin">Admin</option>
+                <option value="User">User</option>
+                <option value="Newbie">Newbie</option>
+              </select>
+            </div>
+            <div>
+              <p>Birthday</p>
+              <input id="birthday" class="class01" type="date" />
+            </div>
+            <div>
+              <p>Status</p>
+              <div class="class02">
+                <input id="active" type="radio" name="Status" value="Active"/> Active
+                <input id="deactive" class="radio02" type="radio" name="Status" value="Deactive" /> Deactive
+              </div>
+            </div>
+          </div>
+          <div class="class03">
+            <p>Description</p>
+            <textarea name="" id="" cols="120" rows="10"></textarea>
+          </div>
+          <div class="class04">
+            <button id="back">Back</button>
+            <button id="add" class="button2">Save</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="error-message" class="error-popup"></div>
+    <div id="success-message" class="success">
+      Bạn đã sửa thành công!
+    </div>
+
+    <script src="./../Js/edit.js"></script>
+  </body>
+</html>

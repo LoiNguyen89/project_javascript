@@ -1,0 +1,157 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 100%;
+  display: flex;
+  height: 48px;
+}
+.trello {
+  width: 20%;
+  border-bottom: 1px solid rgb(186, 187, 187);
+  padding-left: 20px;
+  padding-top: 15px;
+}
+.trello img {
+  height: 20px;
+  width: 100px;
+}
+.null {
+  width: 80%;
+  border-left: 1px solid rgb(186, 187, 187);
+  border-bottom: 1px solid rgb(186, 187, 187);
+  padding-top: 10px;
+  padding-left: 50px;
+}
+
+.container01 {
+  width: 100%;
+  display: flex;
+}
+.table {
+  width: 20%;
+  padding-left: 20px;
+  padding-top: 50px;
+}
+.table div {
+  height: 40px;
+  width: 100%;
+}
+
+.table div a {
+  color: rgb(12, 110, 253);
+  text-decoration: none;
+}
+.table div {
+  font-size: 15px;
+}
+
+.container02 {
+  border-left: 1px solid rgb(186, 187, 187);
+  padding-left: 52px;
+  padding-right: 52px;
+  width: 80%;
+  padding-top: 20px;
+}
+.container02 h2 {
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgb(186, 187, 187);
+}
+.input {
+  padding-left: 700px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  position: relative;
+}
+.input input {
+  width: 300px;
+  height: 30px;
+  border-radius: 10px;
+  padding-left: 10px;
+  color: rgb(148, 155, 169);
+}
+
+.input a {
+  position: absolute;
+  top: 6px;
+  left: 970px;
+  color: rgb(148, 155, 169);
+}
+.thead td {
+  width: calc(100% / 7);
+  height: 45px;
+  color: rgb(148, 155, 169);
+  background-color: rgb(249, 250, 251);
+
+  padding-left: 20px;
+}
+table {
+  border-spacing: 0px;
+}
+tbody tr td {
+  height: 70px;
+  width: calc(100% / 7);
+  padding-left: 20px;
+  border-bottom: 2px solid rgb(244, 245, 247);
+}
+
+td i {
+  margin-right: 15px;
+}
+.delete {
+  color: rgb(255, 0, 0);
+}
+.update {
+  color: rgb(255, 172, 19);
+  text-decoration: none;
+}
+.button a {
+  text-decoration: none;
+}
+
+.status {
+  width: 68px;
+  border-radius: 20px;
+  background-color: #ecfdf3;
+  color: rgb(19, 183, 106);
+  display: flex;
+}
+.status span {
+  height: 10px;
+  width: 10px;
+  border-radius: 50%;
+  background-color: rgb(19, 183, 106);
+  margin: 5px 5px 5px;
+}
+
+.statusOff {
+  width: 83px;
+  border-radius: 20px;
+  background-color: rgb(254, 242, 242);
+  color: rgb(185, 29, 27);
+  display: flex;
+}
+.statusOff span {
+  height: 10px;
+  width: 10px;
+  border-radius: 50%;
+  background-color: rgb(185, 29, 27);
+  margin: 5px 5px 5px;
+}
+.error-popup {
+  display: none;
+  position: fixed;
+  top: 55px;
+  right: 20px;
+  background-color: #f44336;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  font-size: 16px;
+  z-index: 1000;
+  animation: fadeInOut 2.5s ease-in-out;
+}

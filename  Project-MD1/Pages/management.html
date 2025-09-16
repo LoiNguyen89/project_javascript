@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./../css/management.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="trello">
+        <img
+          src="../assets/img/./5543fa15ec2bf2848bcc7e055bf7365b9ab61012.png"
+          alt=""
+        />
+      </div>
+      <div id="update" class="null"></div>
+    </div>
+    <div class="container01">
+      <div class="table">
+        <div>YOUR DASHBOART</div>
+        <div>
+          <a id="button01" href=""><i class="fa-solid fa-bars"></i> User dashboart</a>
+        </div>
+        <div>
+          <a id="button02" href=""><i class="fa-solid fa-star"></i> Add newuser</a>
+        </div>
+        <div>
+          <a id="button03" href=""><i class="fa-solid fa-right-from-bracket"></i> Sign out</a>
+        </div>
+      </div>
+      <div class="container02">
+        <h2>
+          <i class="fa-solid fa-bars"></i>
+          User Management
+        </h2>
+        <div class="input">
+          <a id="search" href=""><i class="fa-solid fa-magnifying-glass"></i></a>
+          <input id="searchInput" placeholder="Search user by name" type="text" />
+        </div>
+        <table width="100%">
+          <tr>
+            <thead class="thead">
+              <td>User code</td>
+              <td>Username</td>
+              <td>Email</td>
+              <td>Role</td>
+              <td>Birthday</td>
+              <td>status</td>
+              <td>Actions</td>
+            </thead>
+          </tr>
+          <tbody id="tablebody">
+           
+            
+          </tbody>
+        </table>
+       
+      </div>
+      <div></div>
+    </div>
+    <div id="error-message" class="error-popup"></div>
+
+    <script src="./../Js/management.js"></script>
+  </body>
+</html>

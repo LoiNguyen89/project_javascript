@@ -1,0 +1,95 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+.container01{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.content {
+    margin: 0 auto;
+}
+
+.content .logo {
+    text-align: center;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+
+}
+.container .input{
+    width: 296px;
+    height: 56px;
+    border-radius: 6px;
+    padding-left: 13px;
+    margin-bottom: 3px;
+}
+
+.sigeUp{
+    margin-bottom: 17.6px;
+    font-size: 26.8px;
+}
+
+.container button{
+    background-color: rgb(12, 110, 253);
+    color: white;
+    width: 296px;
+    height: 56px;
+}
+
+.container01 img{
+    margin-bottom: 24px;
+}
+
+.click{
+    margin-top: 11px;
+    margin-bottom: 16px;
+}
+
+.container button{
+    margin-bottom: 72px;
+    border-radius: 6px;
+}
+    
+.checkbox{
+    margin-top: 17px;
+    margin-bottom: 16px;
+}
+
+.success {
+    display: none;
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    background-color: #4caf50;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    font-size: 16px;
+    z-index: 1000;
+    animation: fadeInOut 2s ease-in-out;
+    height: 50px;
+    width: 270px;
+  }
+
+  .error-popup {
+    display: none;
+    position: fixed;
+    top: 60px;
+    left: 20px;
+    background-color: #f44336;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    font-size: 16px;
+    z-index: 1000;
+    animation: fadeInOut 2.5s ease-in-out;
+    
+  }

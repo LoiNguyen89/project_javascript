@@ -1,0 +1,167 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 100%;
+  display: flex;
+  height: 48px;
+}
+.trello {
+  width: 20%;
+  border-bottom: 1px solid rgb(186, 187, 187);
+  padding-left: 20px;
+  padding-top: 15px;
+}
+.trello img {
+  height: 20px;
+  width: 100px;
+}
+.null {
+  width: 80%;
+  border-left: 1px solid rgb(186, 187, 187);
+  border-bottom: 1px solid rgb(186, 187, 187);
+}
+.container01 {
+  width: 100%;
+  display: flex;
+}
+.table {
+  width: 20%;
+  padding-left: 20px;
+  padding-top: 50px;
+}
+.table div {
+  height: 40px;
+  width: 100%;
+}
+
+.table div a {
+  color: rgb(12, 110, 253);
+  text-decoration: none;
+}
+.table div {
+  font-size: 15px;
+}
+
+.container02 {
+  border-left: 1px solid rgb(186, 187, 187);
+  padding-left: 52px;
+  padding-right: 52px;
+  width: 80%;
+  padding-top: 20px;
+}
+.container02 h2 {
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgb(186, 187, 187);
+}
+
+.container03 {
+  display: flex;
+  justify-content: space-between;
+  padding-left: 30px;
+  padding-right: 30px;
+  
+}
+
+.container03 input{
+  padding-left: 10px;
+}
+.class {
+  width: 450px;
+  height: 40px;
+  border-radius: 5px;
+  border: 1px solid rgb(213, 218, 225)
+ 
+}
+.addNew {
+  font-size: 20px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
+.container03 div {
+  padding-bottom: 20px;
+}
+
+.class01 {
+  width: 350px;
+  height: 35px;
+  border-radius: 5px;
+  padding-left: 10px;
+  padding-right: 10px;
+  color: rgb(97, 97, 97);
+  border: 1px solid rgb(213, 218, 225);
+}
+
+.class03 {
+  padding-left: 30px;
+  padding-right: 30px;
+}
+.class03 textarea {
+  width: 100%;
+  height: 100px;
+  border-radius: 5px;
+  margin-bottom: 25px;
+  border: 1px solid rgb(213, 218, 225);
+  
+}
+
+.class04 {
+  padding-left: 30px;
+  padding-right: 30px;
+  display: flex;
+  justify-content: flex-end;
+}
+.class04 button {
+  width: 100px;
+  height: 30px;
+  border-radius: 5px;
+  margin-left: 10px;
+}
+.button2 {
+  color: white;
+  background-color: rgb(0, 122, 255);
+}
+
+.class02 {
+  margin-top: 10px;
+}
+.radio02{
+    margin-left: 20px;
+}
+
+
+.success {
+  display: none;
+  position: fixed;
+  top: 55px;
+  right: 20px;
+  background-color: #4caf50;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  font-size: 16px;
+  z-index: 1000;
+  animation: fadeInOut 2s ease-in-out;
+  height: 50px;
+  width: 240px;
+  
+}
+.error-popup {
+  display: none;
+  position: fixed;
+  top: 55px;
+  right: 20px;
+  background-color: #f44336;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  font-size: 16px;
+  z-index: 1000;
+  animation: fadeInOut 2.5s ease-in-out;
+  
+}
